@@ -1,23 +1,23 @@
 class Iwe < Formula
   desc "Markdown knowledge base you and your AI agent work on together"
   homepage "https://iwe.md"
-  version "0.37.0"
+  version "0.38.0"
   license "Apache-2.0"
 
   on_macos do
     url "https://github.com/iwe-org/iwe/releases/download/iwe-v#{version}/iwe-v#{version}-universal-apple-darwin.tar.gz"
-    sha256 "04d9b50fd6090490f428290b69f1499694da28eb8fba647daf03735968d4527c"
+    sha256 "f6d3b7293751ceb97ac7439b5ab625dcb418b137f21c43c0c335360350ac7201"
   end
 
   on_linux do
     on_intel do
       url "https://github.com/iwe-org/iwe/releases/download/iwe-v#{version}/iwe-v#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "70945f5bdd158142f8844a171005d4cf098938b68b6409c1f0352a0a53e51911"
+      sha256 "8b170ac4733bf81c24db18f125d96ef193c93376784b839740e4b02ab42ae078"
     end
 
     on_arm do
       url "https://github.com/iwe-org/iwe/releases/download/iwe-v#{version}/iwe-v#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "4d3c21c3691cfe0f3f93cdd968011ed43ec89d27a07834cec4909d5036f53f86"
+      sha256 "72911449d23a4bacfc2affbfd48f6205821a365f3545af427338daba6caa78cf"
     end
   end
 
